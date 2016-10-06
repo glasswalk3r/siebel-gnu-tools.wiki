@@ -4,14 +4,14 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 
 ## Table of contents ##
 
-* [Compile SRF](#Compile SRF)
+* [Compile SRF](#compile-srf)
 * [Siebel defrag] (#Siebel defrag)
 * [Server manager 2] (#Server manager 2)
 * [Transaction Router Performance reporter] (#Transaction Router Performance reporter)
 * [Dx reporter](#Dx reporter)
 * [Siebel local data base dumper](#Siebel local data base dumper)
 * [Devel::AssertOS::OSFeatures::SupportsSiebel](#Devel::AssertOS::OSFeatures::SupportsSiebel)
-* [Setup instructions](#Setup instructions)
+* [Setup instructions](#setup-instructions)
 
 ## Compile SRF ##
 
