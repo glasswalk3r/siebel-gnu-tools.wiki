@@ -112,7 +112,7 @@ Here is an screen-shot of the tool in action:
 
 ![Local database dump example](https://github.com/glasswalk3r/siebel-gnu-tools/wiki/images/db_dumper.png)
 
-The program just asks for some command lines parameters (see -h for online help) and starts doing the process. The copy occurs generally very fast. As an example, I was able to dump a Siebel local database to a SQLite in ~760 seconds by using a Dell notebook with the following configuration:
+The program just asks for some command lines parameters (see -h for online help) and starts doing the process. The copy occurs generally very fast. As an example, the author was able to dump a Siebel local database to a SQLite in ~760 seconds by using a Dell notebook with the following configuration:
   * Intel Core i5-3360 2.80Ghz
   * 3,4Gb memory
   * Windows 7 Enterprise Service pack 1
@@ -120,7 +120,10 @@ The program just asks for some command lines parameters (see -h for online help)
 
 Considering that Endpoint Encryption is really an I/O performance hog, the copy occurs very fast.
 
-You can more implementations details of Siebel local database dumper at http://slashlogging.blogspot.com/2013/04/improving-bulk-inserts-on-sqlite.html.
+You can read more implementations details of Siebel local database dumper at http://slashlogging.blogspot.com/2013/04/improving-bulk-inserts-on-sqlite.html.
+
+* Language code = Perl
+* Runs at = any operation system that supports Perl
 
 ## Detect OS supported by Siebel ##
 
@@ -131,6 +134,9 @@ By simply importing this module in your Perl code, it will check if the running 
 This is quite useful to validate software configuration and if the author wants to make the code available at [CPAN](http://search.cpan.org).
 
 Devel::AssertOS::OSFeatures::SupportsSiebel is also available at [Comprehensive Perl Archive Network](http://search.cpan.org) (CPAN) as well.
+
+* Language code = Perl
+* Runs at = any operation system that supports Perl
 
 ## Crash Monitor ##
 
@@ -186,12 +192,18 @@ To generate HTML documentation for this module issue the command:
 ```
 pydoc -w crash_monitor
 ```
+* Language code = Python
+* Runs at = Linux with Python 2.x installed
 
 # Setup instructions #
 
-For Powershell programs, just unpacking the tarball will be enough. Of course, the scripts will need their respective interpreter to be able to run (Perl or Windows Powershell).
+For Powershell programs, just unpacking the tarball will be enough. Of course, the scripts will need their respective interpreter to be able to run (Perl, Python or Windows Powershell).
 
-Perl itself can be download from http://www.perl.org/get.html. Windows Powershell version 2 can be downloaded from http://www.microsoft.com/en-us/download/.
+Perl itself can be download from http://www.perl.org/get.html. 
+
+Windows Powershell version 2 can be downloaded from http://www.microsoft.com/en-us/download/.
+
+Python can be downloaded from http://www.python.org.
 
 ## Perl programs ##
 
