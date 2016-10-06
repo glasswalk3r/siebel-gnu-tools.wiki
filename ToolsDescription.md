@@ -10,7 +10,7 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Transaction Router Performance reporter] (#transaction-router-performance-reporter)
 * [Dx reporter](#dx-reporter)
 * [Siebel local data base dumper](#siebel-local-database-dumper)
-* [Detected OS supported by Siebel](#detect-os-supported-by-siebel)
+* [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Setup instructions](#setup-instructions)
 
 ## Compile SRF ##
@@ -125,7 +125,7 @@ Considering that Endpoint Encryption is really an I/O performance hog, the copy 
 
 You can more implementations details of Siebel local database dumper at http://slashlogging.blogspot.com/2013/04/improving-bulk-inserts-on-sqlite.html.
 
-## Detected OS supported by Siebel ##
+## Detect OS supported by Siebel ##
 
 This is a generic Perl module that is useful for developers that want to publish any code intended to work with Siebel CRM system.
 
