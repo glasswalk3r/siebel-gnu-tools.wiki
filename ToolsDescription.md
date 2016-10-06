@@ -1,8 +1,17 @@
-
-
 # Introduction #
 
 There are several programs available when downloading Siebel GNU Tools. Some of those tools are multi-platform others are for a specific OS.
+
+## Table of contents ##
+
+* [Compile SRF](#Compile SRF)
+* [Siebel defrag] (#Siebel defrag)
+* [Server manager 2] (#Server manager 2)
+* [Transaction Router Performance reporter] (#Transaction Router Performance reporter)
+* [Dx reporter](#Dx reporter)
+* [Siebel local data base dumper](#Siebel local data base dumper)
+* [Devel::AssertOS::OSFeatures::SupportsSiebel](#Devel::AssertOS::OSFeatures::SupportsSiebel)
+* [Setup instructions](#Setup instructions)
 
 ## Compile SRF ##
 
@@ -18,11 +27,7 @@ The script has the following features:
   * uses a external configuration (XML file)
   * can stop/restart an arbitrary number of Windows Services
   * services will be restarted in the reverse order that they were stopped, which means
-
-Future release will include:
-
   * logging with Log4net
-  * sending e-mails
 
 The script requires the availability of the log4net.dll file as configured in the XML file. More information about the Log4net project can be found at http://logging.apache.org/log4net/index.html
 
