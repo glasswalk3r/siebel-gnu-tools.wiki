@@ -9,7 +9,7 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Server manager 2] (#server-manager-2)
 * [Transaction Router Performance reporter] (#transaction-router-performance-reporter)
 * [Dx reporter](#dx-reporter)
-* [Siebel local data base dumper](#siebel-local-database-dumper)
+* [Siebel local database dumper](#siebel-local-database-dumper)
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Setup instructions](#setup-instructions)
 
@@ -99,7 +99,7 @@ Dx Reporter is capable to count the DX files in parallel (see the command line o
   * Language code = Windows Powershell version 2
   * Runs at = Any MS Windows version that supports Powershell version 2
 
-## Siebel local data base dumper ##
+## Siebel local database dumper ##
 
 This tool enables copying a Siebel local database (a SQL Anywhere database) content to a SQLite database file.
 
