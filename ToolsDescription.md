@@ -63,13 +63,9 @@ This program was created to parse those log files, looking for performance infor
 
 Each point in those charts means the highest value found in that timestamp (not all values will be show in the chart). Here is an example:
 
-![http://siebel-gnu-tools.googlecode.com/files/times_2011-10-14.png](http://siebel-gnu-tools.googlecode.com/files/times_2011-10-14.png)
-
 When the amount of information is too large to fit in a chart, the program can accept a parameter to show only N highest values found in the log files. Please check the command line help for more information.
 
-Additionally, the program will generate a histogram with the total time expend for each one of the nodes processed in a given timestamp. Here is an example:
-
-![http://siebel-gnu-tools.googlecode.com/files/total_time_2011-10-15.png](http://siebel-gnu-tools.googlecode.com/files/total_time_2011-10-15.png)
+Additionally, the program will generate a histogram with the total time expend for each one of the nodes processed in a given timestamp.
 
 With this information, the user can have a hint of when the component started taking too much time to route information and/or have too much operations to execute and compare with measures taken from the servers (like CPU, memory and network usage by time).
 
@@ -77,7 +73,7 @@ If the generated graphics are not enough for the analysis, the program has an ad
 
 With those files is just a matter to import the CSV in your preferred program like Microsoft Excel or [R](http://www.r-project.org/) and generate the graphics in any way you need. Below is an example using R:
 
-![http://siebel-gnu-tools.googlecode.com/files/exported_R.png](http://siebel-gnu-tools.googlecode.com/files/exported_R.png)
+![histogram in R](https://github.com/glasswalk3r/siebel-gnu-tools/wiki/images/histogram.jpg)
 
 **Caution:** beware of new line characters differences between different operational systems! For example, if the log file were generated in a Microsoft Windows, they will have CRLF to define new lines. In any other UNIX the new lines are identified by LF only. While Perl can identify which line character identifies a new line in the operational system it is being executed, perl\_txnrouter will not note those differences and the results generated might contain errors. Be sure to convert those new line characters before processing the logs!
 
@@ -94,11 +90,11 @@ Unfortunately some bad users of Siebel Remote do not synchronize their client at
 
 The Dx reporter helps with that: this Powershell will connect to the Siebel database with OLEDB, create a list of all active nodes in the Siebel Remote and counting how many DX files are waiting in the _outbox_ folder be synchronized, generating a spreadsheet like window (or just plain text) as a report with the node name, user associated, primary held position, last synchronization session and the total amount of DX files read. Here is an example of report:
 
-![http://siebel-gnu-tools.googlecode.com/files/%24returnData%20%20Select-Object%20%20-ExcludeProperty%20RunspaceId%20%20out-gridview_2012-07-20_11-00-40.png](http://siebel-gnu-tools.googlecode.com/files/%24returnData%20%20Select-Object%20%20-ExcludeProperty%20RunspaceId%20%20out-gridview_2012-07-20_11-00-40.png)
+![DX download report](https://github.com/glasswalk3r/siebel-gnu-tools/wiki/images/dx_reporter.png)
 
 Dx Reporter is capable to count the DX files in parallel (see the command line option `-maxThreads` for more information), speeding up the process as much is possible to create the report. Here is a screen-shot as example for limiting the program to use only 10 current "threads":
 
-![http://siebel-gnu-tools.googlecode.com/files/Administrator%20CWINDOWSsystem32WindowsPowerShellv1.0powershell.png](http://siebel-gnu-tools.googlecode.com/files/Administrator%20CWINDOWSsystem32WindowsPowerShellv1.0powershell.png)
+![Running the program with "threads"](https://github.com/glasswalk3r/siebel-gnu-tools/wiki/images/dx_report_threads.png)
 
   * Language code = Windows Powershell version 2
   * Runs at = Any MS Windows version that supports Powershell version 2
@@ -113,7 +109,7 @@ This is very useful if you need to have the data available in other platforms th
 
 Here is an screen-shot of the tool in action:
 
-![http://siebel-gnu-tools.googlecode.com/files/dumper.png](http://siebel-gnu-tools.googlecode.com/files/dumper.png)
+![Local database dump example](https://github.com/glasswalk3r/siebel-gnu-tools/wiki/images/db_dumper.png)
 
 The program just asks for some command lines parameters (see -h for online help) and starts doing the process. The copy occurs generally very fast. As an example, I was able to dump a Siebel local database to a SQLite in ~760 seconds by using a Dell notebook with the following configuration:
   * Intel Core i5-3360 2.80Ghz
