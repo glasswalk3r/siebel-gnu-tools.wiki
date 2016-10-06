@@ -136,8 +136,7 @@ Devel::AssertOS::OSFeatures::SupportsSiebel is also available at [Comprehensive 
 
 crash_monitor is a Python (2.x compatible) script to search for Siebel Server crash files and generate a report to help to identify the problem
 
-If any is found, it will execute all the require steps to retrieve information from the core dumps, FDR, crash file and related log files to generate a complete report about the crash. A summary is also generated as a JSON to STDOUT. Here is an example of the output
-
+If any is found, it will execute all the require steps to retrieve information from the core dumps, FDR, crash file and related log files to generate a complete report about the crash. A summary is also generated as a JSON to STDOUT. Here is an example of the output (two crashes identified):
 ```
 {
 	18192 : {
@@ -169,25 +168,9 @@ If any is found, it will execute all the require steps to retrieve information f
 			'filename' : 'T201609092237_P028019.fdr'
 		},
 		'thread' : '-171263680'
-	},
-	13525 : {
-		'core' : {
-			'last_mod' : '2016-09-05 07:43:40',
-			'executable' : 'siebmtshmw',
-			'size' : 48771072,
-			'generated_by' : 'SIGABRT',
-			'filename' : 'core.13525'
-		},
-		'fdr' : {
-			'last_mod' : '2016-09-05 07:43:40',
-			'size' : 5000032,
-			'filename' : 'T201609031234_P013525.fdr'
-		},
-		'thread' : '-248267888'
 	}
 }
 ```
-
 The core and FDR files might be removed right after (see the configuration file) the analysis is complete.
 
 This script will work on Linux only. It is expected that the gdb program (to extract the core dumps backtrace) and the iniparse (available as RPM package on RedHat, CentOS and Oracle Enterprise Linux) Python module are installed.
