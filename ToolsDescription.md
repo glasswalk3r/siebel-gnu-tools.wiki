@@ -11,6 +11,7 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Dx reporter](#dx-reporter)
 * [Siebel local database dumper](#siebel-local-database-dumper)
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
+* [Crash Monitor](#crash-monitor)
 * [Setup instructions](#setup-instructions)
 
 ## Compile SRF ##
@@ -130,6 +131,28 @@ By simply importing this module in your Perl code, it will check if the running 
 This is quite useful to validate software configuration and if the author wants to make the code available at [CPAN](http://search.cpan.org).
 
 Devel::AssertOS::OSFeatures::SupportsSiebel is also available at [Comprehensive Perl Archive Network](http://search.cpan.org) (CPAN) as well.
+
+## Crash Monitor ##
+
+crash_monitor is a Python (2.x compatible) script to search for Siebel Server crash files and generate a report to help to identify the problem
+
+If any is found, it will execute all the require steps to retrieve information from the core dumps, FDR, crash file and related log files to generate a complete information about the crash. A summary with the information is generated as a JSON to STDOUT.
+
+The core and FDR files might be removed right after (see the configuration file).
+
+This script will work on Linux only. It is expected that the gdb program (to extract the core dumps backtrace) and the iniparse (available as RPM package on RedHat, CentOS and Oracle Enterprise Linux) Python module are installed.
+
+The script crash_monitor has also an online documentation. You can check it with:
+
+```
+pydoc crash_monitor
+```
+
+To generate HTML documentation for this module issue the command:
+
+```
+pydoc -w crash_monitor
+```
 
 # Setup instructions #
 
