@@ -5,12 +5,12 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 ## Table of contents ##
 
 * [Compile SRF](#compile-srf)
-* [Siebel defrag] (#Siebel defrag)
-* [Server manager 2] (#Server manager 2)
-* [Transaction Router Performance reporter] (#Transaction Router Performance reporter)
-* [Dx reporter](#Dx reporter)
-* [Siebel local data base dumper](#Siebel local data base dumper)
-* [Devel::AssertOS::OSFeatures::SupportsSiebel](#Devel::AssertOS::OSFeatures::SupportsSiebel)
+* [Siebel defrag] (#siebel-defrag)
+* [Server manager 2] (#server-manager-2)
+* [Transaction Router Performance reporter] (#transaction-router-performance-reporter)
+* [Dx reporter](#dx-reporter)
+* [Siebel local data base dumper](#siebel-local-database-dumper)
+* [Detected OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Setup instructions](#setup-instructions)
 
 ## Compile SRF ##
@@ -125,7 +125,7 @@ Considering that Endpoint Encryption is really an I/O performance hog, the copy 
 
 You can more implementations details of Siebel local database dumper at http://slashlogging.blogspot.com/2013/04/improving-bulk-inserts-on-sqlite.html.
 
-## Devel::AssertOS::OSFeatures::SupportsSiebel ##
+## Detected OS supported by Siebel ##
 
 This is a generic Perl module that is useful for developers that want to publish any code intended to work with Siebel CRM system.
 
