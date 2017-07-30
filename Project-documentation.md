@@ -13,9 +13,9 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Crash Monitor](#crash-monitor)
 * [Setup instructions](#setup-instructions)
-* [ETL SQL Info] (#etl-sql-info)
+* [ETL SQL Info](#etl-sql-info)
 
-## Compile SRF ##
+## Compile SRF
 
 This Windows Powershell 2 script will:
 
@@ -36,7 +36,7 @@ The script requires the availability of the log4net.dll file as configured in th
   * Language code = Windows Powershell version 2
   * Runs at = Any MS Windows version that supports Powershell version 2
 
-## Siebel defrag ##
+## Siebel defrag
 
 This script will stop the Siebel Services in a server and start the `defrag.exe` program to defragment the server disks. Once the defragmentation is finished, the services will be turned on again.
 
@@ -45,7 +45,7 @@ This script is specially useful for Siebel development servers based on MS Windo
   * Language code = Windows Powershell version 2
   * Runs at = Any MS Windows version that supports Powershell version 2
 
-## Server manager 2 ##
+## Server manager 2
 
 This script is a replacement for the `srvrmgr.exe` command line program: it uses the Windows Crypto API to cryptographic the login and password used to access a given Siebel Enterprise and execute arbitrarily commands. See the [Win32::CryptData](http://search.cpan.org/~lmasara/Win32-CryptData-0.02/CryptData.pm) module for more information about this process. Please check the command line help for more information.
 
@@ -197,11 +197,13 @@ pydoc -w crash_monitor
 * Language code = Python
 * Runs at = Linux with Python 2.x installed
 
-## ETL SQL Info ##
+## ETL SQL Info
 
 Tired of copying and pasting information about the format of files used in a given ETL process?
 
 Well, go ahead and give a try to this little program: paste your SQL SELECT statement and got back all the details you (probably) need without a sweat.
+
+![sample image](https://user-images.githubusercontent.com/3854915/28749998-6e78be3c-74b1-11e7-8abc-57f692346de8.png)
 
 * Language code = Perl
 * Runs at = any OS that supports Perl and wxWidgets
