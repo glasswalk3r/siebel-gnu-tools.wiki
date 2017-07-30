@@ -205,6 +205,8 @@ Well, go ahead and give a try to this little program: paste your SQL SELECT stat
 
 ![sample image](https://user-images.githubusercontent.com/3854915/28749998-6e78be3c-74b1-11e7-8abc-57f692346de8.png)
 
+Which database does it work? Well, any that is supported by the powerful [https://metacpan.org/pod/DBI](DBI)!
+
 * Language code = Perl
 * Runs at = any OS that supports Perl and wxWidgets
 
