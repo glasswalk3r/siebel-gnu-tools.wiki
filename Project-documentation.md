@@ -13,6 +13,7 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Crash Monitor](#crash-monitor)
 * [Setup instructions](#setup-instructions)
+* [ETL SQL Info] (#etl-sql-info)
 
 ## Compile SRF ##
 
@@ -138,7 +139,7 @@ Devel::AssertOS::OSFeatures::SupportsSiebel is also available at [Comprehensive 
 * Language code = Perl
 * Runs at = any operation system that supports Perl
 
-## Crash Monitor
+## Crash Monitor ##
 
 `crash_monitor` is a Python (2.x compatible) program to search for Siebel Server crash files and generate a report to help to identify the problem
 
@@ -195,6 +196,15 @@ pydoc -w crash_monitor
 ```
 * Language code = Python
 * Runs at = Linux with Python 2.x installed
+
+## ETL SQL Info ##
+
+Tired of copying and pasting information about the format of files used in a given ETL process?
+
+Well, go ahead and give a try to this little program: paste your SQL SELECT statement and got back all the details you (probably) need without a sweat.
+
+* Language code = Perl
+* Runs at = any OS that supports Perl and wxWidgets
 
 # Setup instructions
 
