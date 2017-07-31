@@ -199,9 +199,9 @@ pydoc -w crash_monitor
 
 ## ETL SQL Info
 
-Tired of copying and pasting information about the format of files used in a given ETL process?
+Tired of copying and pasting information about the format of columns/fields used in a given ETL process from/to a relational database?
 
-Well, go ahead and give a try to this little program: paste your SQL SELECT statement and got back all the details you (probably) need without a sweat.
+Well, go ahead and give a try to this little program: paste your `SELECT` statement and get back all the details you (probably) need without a sweat.
 
 ![sample image](https://user-images.githubusercontent.com/3854915/28749998-6e78be3c-74b1-11e7-8abc-57f692346de8.png)
 
