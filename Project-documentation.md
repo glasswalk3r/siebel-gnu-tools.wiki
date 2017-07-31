@@ -12,8 +12,8 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Siebel local database dumper](#siebel-local-database-dumper)
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
 * [Crash Monitor](#crash-monitor)
-* [Setup instructions](#setup-instructions)
 * [ETL SQL Info](#etl-sql-info)
+* [Setup instructions](#setup-instructions)
 
 ## Compile SRF
 
