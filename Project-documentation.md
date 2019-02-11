@@ -11,7 +11,6 @@ There are several programs available when downloading Siebel GNU Tools. Some of 
 * [Dx reporter](#dx-reporter)
 * [Siebel local database dumper](#siebel-local-database-dumper)
 * [Detect OS supported by Siebel](#detect-os-supported-by-siebel)
-* [Crash Monitor](#crash-monitor)
 * [ETL SQL Info](#etl-sql-info)
 * [Setup instructions](#setup-instructions)
 
@@ -138,64 +137,6 @@ Devel::AssertOS::OSFeatures::SupportsSiebel is also available at [Comprehensive 
 
 * Language code = Perl
 * Runs at = any operation system that supports Perl
-
-## Crash Monitor ##
-
-`crash_monitor` is a Python (2.x compatible) program to search for Siebel Server crash files and generate a report to help to identify the problem
-
-If any is found, it will execute all the require steps to retrieve information from the core dumps, FDR, crash file and related log files to generate a complete report about the crash. A summary is also generated as a JSON to STDOUT. Here is an example of the output (two crashes identified):
-
-```javascript
-{
-	18192 : {
-		'core' : {
-			'last_mod' : '2016-09-08 17:46:08',
-			'executable' : 'siebprocmw',
-			'size' : 211382272,
-			'generated_by' : 'SIGABRT',
-			'filename' : 'core.18192'
-		},
-		'fdr' : {
-			'last_mod' : '2016-09-08 17:46:07',
-			'size' : 5000032,
-			'filename' : 'T201609081518_P018192.fdr'
-		},
-		'thread' : '-247841904'
-	},
-	28019 : {
-		'core' : {
-			'last_mod' : '2016-09-09 22:40:22',
-			'executable' : 'siebmtshmw',
-			'size' : 356610048,
-			'generated_by' : 'SIGABRT',
-			'filename' : 'core.28019'
-		},
-		'fdr' : {
-			'last_mod' : '2016-09-09 22:40:22',
-			'size' : 5000032,
-			'filename' : 'T201609092237_P028019.fdr'
-		},
-		'thread' : '-171263680'
-	}
-}
-```
-The core and FDR files might be removed right after (see the configuration file) the analysis is complete.
-
-This script will work on Linux only. It is expected that the `gdb` program (to extract the core dumps backtrace) and the `iniparse` (available as RPM package on RedHat, CentOS and Oracle Enterprise Linux) Python module are installed.
-
-The script crash_monitor has also an on-line documentation. You can check it with:
-
-```
-pydoc crash_monitor
-```
-
-To generate HTML documentation for this module issue the command:
-
-```
-pydoc -w crash_monitor
-```
-* Language code = Python
-* Runs at = Linux with Python 2.x installed
 
 ## ETL SQL Info
 
